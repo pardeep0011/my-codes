@@ -49,9 +49,11 @@ Run the text-generation and summarization examples from the repository root:
 ```bash
 python text_generater.py
 python text_summarizer.py
+python speech_to_text.py
+python neural_style_transfer.py content.jpg style.jpg --output stylized.png
 ```
 
-The speech-recognition and neural-style-transfer scripts currently contain example input configuration in their source files. Set those paths to files on your machine before running them. Speech recognition requires a supported audio file and an internet connection. Neural style transfer requires both a content image and a style image.
+Speech recognition requires a supported audio file and an internet connection. Neural style transfer accepts image paths as command-line arguments and saves the generated image to the path you choose.
 
 ## Project status
 
