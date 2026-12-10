@@ -44,16 +44,14 @@ Install one requirements file at a time. PyTorch and TensorFlow are large packag
 
 ## Running the scripts
 
-Run commands from the repository root:
+Run the text-generation and summarization examples from the repository root:
 
 ```bash
-python speech_to_text.py path/to/audio.wav
-python text_summarizer.py
 python text_generater.py
-python neural_style_transfer.py --help
+python text_summarizer.py
 ```
 
-The current scripts are learning examples. Review each file's configuration and input requirements before running it. In particular, neural style transfer requires content and style images, while speech recognition requires a supported audio file and an internet connection.
+The speech-recognition and neural-style-transfer scripts currently contain example input configuration in their source files. Set those paths to files on your machine before running them. Speech recognition requires a supported audio file and an internet connection. Neural style transfer requires both a content image and a style image.
 
 ## Project status
 
