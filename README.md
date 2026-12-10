@@ -1,8 +1,8 @@
 # AI and Machine Learning Experiments
 
-A collection of small, independent Python projects exploring computer vision, speech recognition, natural-language processing, and sequence models.
+A collection of independent Python experiments in computer vision, speech recognition, natural-language processing, and sequence modelling.
 
-This repository is intentionally organized as standalone experiments rather than one install-everything application. Install only the dependencies required by the script you want to run.
+Each script explores a specific AI/ML technique and can be run separately. Dependencies are split by experiment so you do not need to install every large ML framework just to try one project.
 
 ## Projects
 
